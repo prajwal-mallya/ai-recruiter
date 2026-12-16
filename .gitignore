@@ -1,7 +1,9 @@
 node_modules/
+.next/
 venv/
 backend/venv/
+backend/uploads/
 __pycache__/
-.env
+.env*
 dist/
 build/
